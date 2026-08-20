@@ -1,0 +1,6 @@
+{
+  "name": "MatrixOps - IT Operations & Project Management Command Center",
+  "description": "Enterprise IT Operations & Project Management Hub featuring Thailand working calendar capacity heatmaps, Project 360° Hub, server maintenance ledgers, interactive dependency graph, living SOP runbooks, CI/CD telemetry, Time-Travel RCA correlator, and 5W1H audit governance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
